@@ -15,7 +15,7 @@ function loadHtmlTemplate(element, url) {
 (function() {
 	// Create frames
 	createFloatingFrame("dEdit_primary", 480, 640, {"offset": "center"});
-	createFloatingFrame("dEdit_secondary", 480, 440, {"offset": "center"});
+	createFloatingFrame("dEdit_secondary", 480, 560, {"offset": "center"});
 	
 	// Inject HTML and apply bindings
 	loadHtmlTemplate($("#dEdit_primary_content"),"coui://ui/mods/DirectEdit3/res/panel_main.html");

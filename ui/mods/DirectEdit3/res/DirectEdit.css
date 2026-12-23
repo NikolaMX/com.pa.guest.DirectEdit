@@ -128,6 +128,17 @@
 	vertical-align: bottom;
 	margin: -4px 0 8px;
 }
+#dEdit_systemOption input[type="checkbox"] {
+	-webkit-appearance: checkbox;
+	appearance: auto;
+	box-sizing: border-box;
+	width: 14px;
+	height: 14px;
+	padding: 0;
+	background: initial;
+	border: initial;
+	vertical-align: middle;
+}
 #dEdit_planetDetail {
 	vertical-align: bottom;
 	height: 500px;
@@ -159,7 +170,7 @@
 	padding: 4px;
 }
 .dEdit_itemDetail {
-	height: 396px;
+	height: 500px;
 }
 .dEdit_itemTools {
 	height: 364px;
